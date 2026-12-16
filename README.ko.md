@@ -11,6 +11,10 @@
 
 [Technical Report (PDF)](https://sihunwang-skala.github.io/sihunwang-portfolio/health-agent/report.pdf)
 
+### HistoryCart: 개인 맞춤 장보기 Agent
+- **핵심 역량:** Python, FastAPI, Custom Orchestration, Multi-Agent, Claude Agent SDK, OpenAI Responses API, React
+- **역할 및 성과:** 구매 이력으로 장바구니를 미리 챙기는 Agent와 Orchestrator 직접 설계. 요청에 따라 Code, Workflow, Single Agent, Multi-Agent 중 선택. **66가지 장보기 요청**, **13개 Agent/LLM 역할**, 서버 자동 테스트 **334개** 통과
+
 ### [L10n Quality Agent](https://github.com/sihunwang-skala/l10n-quality-agent)
 - **핵심 역량:** LangChain, MQM Evaluation, Tool Routing, Deterministic Validation, HITL
 - **역할 및 성과:** 오류 유형별 번역 수정, 재검증, Rollback, 실행 기록 및 Human Approval Workflow 구현
